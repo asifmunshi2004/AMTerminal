@@ -1,0 +1,21 @@
+{
+  "name": "am-terminal-listener",
+  "version": "1.0.0",
+  "description": "Always-on WhatsApp + Gmail listener for AM Terminal",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "get-gmail-token": "node src/get-gmail-token.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "express": "^4.19.2",
+    "googleapis": "^144.0.0",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
